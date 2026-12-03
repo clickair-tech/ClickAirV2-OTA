@@ -1,14 +1,14 @@
 {
   "packageName": "com.dnsv2",
-  "versionCode": 64,
-  "versionName": "0.2.61",
-  "sha256": "75caaf72003a0c109c081b14e92bb0ef903292b8d3e3c28c271989a49ebd6e9a",
-  "sizeBytes": 4577145,
+  "versionCode": 65,
+  "versionName": "0.2.62",
+  "sha256": "4edd9f71db9fe8f0410cf289ef5994141b8556436a8b34c3539845fe24fcc360",
+  "sizeBytes": 4585337,
   "signingCertificateSha256": "9873a6743f2b0c3eab21faa105dd975e8fc30539fc803e426bf2d601b967cf26",
   "schemaVersion": 1,
   "channel": "owner-qa",
   "available": true,
-  "apkUrl": "https://github.com/clickair-tech/ClickAirV2-OTA/releases/download/owner-qa-v64-8f864e03b9bf/ClickAirV2-fixed-key.apk",
-  "releaseNotes": "V64 Owner QA (0.2.61): Task 7C sanitized diagnostic labels. Real device verification still needed.",
-  "publishedAt": "2026-11-25T08:20:00.000Z"
+  "apkUrl": "https://github.com/clickair-tech/ClickAirV2-OTA/releases/download/owner-qa-v65-5c1cd4e56afc/ClickAirV2-fixed-key.apk",
+  "releaseNotes": "V65 Owner QA (0.2.62): #124 diagnostic capacity/priority, #125 AARide structure-based compatibility (no version-number hard gate). Real device verification still needed.",
+  "publishedAt": "2026-12-03T17:52:15.000Z"
 }
